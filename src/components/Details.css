@@ -1,0 +1,7 @@
+
+.table td .td{
+  display: flex;
+ justify-content: flex-end; 
+  font-Weight: bold;
+  margin-Top: 5px;
+}
